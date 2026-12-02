@@ -5,9 +5,9 @@ import "errors"
 type Prioridade string
 
 const (
-	PrioridadeVermelho Prioridade = "VERMELHO"
-	PrioridadeAmarelo  Prioridade = "AMARELO"
-	PrioridadeVerde    Prioridade = "VERDE"
+	PrioridadeVermelho Prioridade = "vermelho"
+	PrioridadeAmarelo  Prioridade = "amarelo"
+	PrioridadeVerde    Prioridade = "verde"
 )
 
 type Estado string
